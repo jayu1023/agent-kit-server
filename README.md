@@ -17,9 +17,7 @@ It runs with **no API key, no network and no Docker**: the default planner is
 deterministic and `web_search` searches a bundled corpus. `make install && make test`
 is the whole setup.
 
-**Docs:** [`docs/EXPLAINER.md`](docs/EXPLAINER.md) — how each piece works and why.
-[`docs/INTERVIEW_GUIDE.md`](docs/INTERVIEW_GUIDE.md) — how to present and defend it.
-[`docs/TRACE.md`](docs/TRACE.md) — real captured span trees, including the approval pause.
+**Docs:** [`docs/EXPLAINER.md`](docs/EXPLAINER.md) — how each piece works and why. [`docs/GLOSSARY.md`](docs/GLOSSARY.md) — every term defined, with diagrams. [`docs/TRACE.md`](docs/TRACE.md) — real captured span trees, including the approval pause.
 
 ---
 

@@ -10,3 +10,4 @@ clients/flutter_smoke/build/
 clients/flutter_smoke/.flutter-plugins*
 clients/flutter_smoke/pubspec.lock
 data/trace.jsonl
+docs/INTERVIEW_GUIDE.md
